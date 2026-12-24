@@ -1,8 +1,17 @@
 # Tapestry Python client
 
-The canonical `tapestry-client` package for the Tapestry ecosystem. Tapestry itself
-and every Python companion app depend on this distribution. The old core package
-copy is retired.
+> **Retired (December 2026).** This repository is no longer maintained. The
+> `tapestry-client` package now lives inside the Tapestry platform repository as
+> `packages/tapestry_client`, where it is versioned, tested and released together
+> with the platform API it talks to. This copy is kept read-only for reference and
+> will not receive fixes; in particular it predates the removal of
+> `MailRuleRead.bypass_review`.
+
+What follows is the README as it stood when the package moved.
+
+---
+
+The `tapestry-client` package for the Tapestry ecosystem.
 
 ```python
 from tapestry_client import TapestryClient
